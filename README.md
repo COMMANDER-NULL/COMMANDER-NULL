@@ -63,6 +63,8 @@
 
 ➖ Don’t take inspo or copy my outfits
 
+➖ Don’t flirt with me 🫩🫩 I have a boyfriend and I’m not interested in you Ty
+
 ➖ I block freely 
 
    <p align="center">
