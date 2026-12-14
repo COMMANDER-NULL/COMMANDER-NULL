@@ -74,6 +74,12 @@
 </details>
 
 <p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31mkh2xuxsxykrpvinqwn7455oca&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=false">
+  </a>
+</p>
+
+<p align="center">
   <img src="https://cdn.discordapp.com/attachments/790039665536532495/1581473228080025663/IMG_2554.gif?ex=6b1f3d37&is=6b1debb7&hm=d9ae4b77b37c31cb08d0b9411fdc89d6a9dbe30deeb887ca308cb2350bbf9620&" alt="Description" width="750">
 </p>
 
