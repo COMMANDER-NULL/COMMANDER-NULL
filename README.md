@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-   <a href="https://hits.sh/github.com/githubNULL-COMMANDER/"><img alt="Hits" src="https://hits.sh/github.com/githubNULL-COMMANDER.svg?style=plastic&label=null&color=000000&labelColor=000000"/></a>
+   <a href="https://hits.sh/github.com/githubNULL-COMMANDER/"><img alt="Hits" src="https://hits.sh/github.com/githubNULL-COMMANDER.svg?style=plastic&label=null&extraCount=100000&color=000000&labelColor=000000"/></a>
 </p>
 
 <p align="center">
